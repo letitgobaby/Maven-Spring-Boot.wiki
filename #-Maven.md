@@ -6,10 +6,6 @@
 
 - ***POM***( project object model )에 기반하여 프로젝트를 관리한다.
 
-- 메이븐으로 만든 JAVA 프로젝트 구조 
-
-
-
 
 
 

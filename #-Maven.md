@@ -11,6 +11,14 @@
 
 <br /><br />
 
+#### # 참고 사이트 
+
+- [Creating a Multi Module Project](https://spring.io/guides/gs/multi-module/)
+
+- [Maven by Example](https://books.sonatype.com/mvnex-book/reference/multimodule-sect-simple-parent.html)
+
+<br /><br /><br />
+
 ## # Maven 실행
 
 
@@ -98,4 +106,6 @@
 #### - 왜 POM을 상속하면서 모듈로 사용할까 ?
 
 - [Maven Guide](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html#project-inheritance-vs-project-aggregation) 에서 설명한 이유로는 코드 중복을 피하기 위해서이다. 여러 프로젝트에서 공통적으로 사용되는 부분을 묶어 하나의 공통 모듈로 관리하고 각각의 서비스들을 따로 만들어 공통 모듈을 상속하여 사용한다.
+
+
 
